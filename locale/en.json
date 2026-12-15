@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Prompt optimizer",
+    "description": "Adds an ✨ Optimize prompt button to the composer toolbar: rewrites the current draft into a structured prompt and fills it back, using the model route already configured for the session without an extra API key.",
+    "detail": "docs/DETAIL.md"
+  }
+}

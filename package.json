@@ -1,0 +1,39 @@
+{
+  "name": "dsh-prompt-optimizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Optimize the draft in the composer into a structured prompt with one click.",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "slots",
+        "locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.2"
+  }
+}
